@@ -1,0 +1,42 @@
+═══════════════════════════════════════════
+LILYLEAP — PLAY STORE LISTING
+com.hilaryinov.lilyleap
+═══════════════════════════════════════════
+
+APP TITLE (max 50 chars):
+LilyLeap: Frog Jump Puzzle
+
+SHORT DESCRIPTION (max 80 chars):
+Hop frogs over each other across the pond. Leave one frog standing! 150 levels.
+
+FULL DESCRIPTION:
+🐸 HOP. SPLASH. LAST FROG STANDING. 🐸
+
+On a moonlit pond sits a cluster of frogs on lily pads. Tap a frog to make it leap over a neighbor and onto the empty pad beyond — the frog it jumped splashes away. Keep leaping until just ONE frog remains. Solve it cleanly and you're a pond master.
+
+🌙 HOW TO PLAY
+• Tap a frog to pick it
+• Tap a glowing lily pad to leap it over an adjacent frog
+• The jumped frog hops away with a splash
+• Frogs only jump in straight lines onto empty pads
+• Get down to a single frog to win the pond!
+
+✨ FEATURES
+• 150 ponds: Easy (5–7 frogs), Medium (8–10), Hard (12–15)
+• Every pond is guaranteed solvable down to one frog — built backwards from the solution
+• Unlimited undo, plus a "no moves left" warning so you're never lost
+• Clean play rewarded: finish with zero undos for 3 stars
+• Adorable frogs, glowing lily pads, fireflies and pond ripples
+• Soothing nighttime pond ambience
+• Haptic feedback
+• 100% offline, no ads, no purchases, zero data collection
+
+🧠 THE TIMELESS JUMP PUZZLE
+This is classic peg solitaire — a puzzle that's charmed players for centuries — dressed in pond moonlight. Simple to grasp, surprisingly deep to master. One wrong leap can strand a frog forever.
+
+Hop in. Make a splash. 🐸🌙
+
+CATEGORY: Games > Puzzle
+CONTENT RATING: Everyone
+PRICE: Free
+TAGS: peg solitaire, jump, frog, puzzle, logic, pond, brain, classic, leap, board
